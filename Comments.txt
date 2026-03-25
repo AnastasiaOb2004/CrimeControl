@@ -1,0 +1,22 @@
+Тема: "Картотека Інтерполу"
+
+
+Користувачі: 
+
+Адмін - може редагувати дані.
+
+Логін: test1
+Пароль: 123
+
+Переглядач - може тільки переглядати.
+
+Логін: test2
+Пароль: 123
+
+Інструкція:
+
+Треба завантажити базу даних "CriminalDatabase3.bacpac". Потім у JSON File "appsettings" треба заповнити дані у вигляді:  
+"Data Source= myServerAddress ; Initial Catalog = CriminalDatabase3; Trusted_Connection=True"
+
+Для запуску програми треба знайти CrimeControl application. Шлях:
+FinalProjectCrimeControl\CrimeControl\bin\Debug\net6.0-windows

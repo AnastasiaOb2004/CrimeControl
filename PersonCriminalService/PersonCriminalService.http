@@ -1,0 +1,6 @@
+@PersonCriminalService_HostAddress = http://localhost:5271
+
+GET {{PersonCriminalService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

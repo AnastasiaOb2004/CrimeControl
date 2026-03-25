@@ -1,0 +1,68 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net6.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Dapper" Version="2.1.66" />
+      <PackageReference Include="HIC.System.Windows.Forms.DataVisualization" Version="1.0.1" />
+      <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.2" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.5" />
+      <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+      <PackageReference Include="System.Data.SqlClient" Version="4.8.5" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="appsettings.json" />
+      <None Remove="Dockerfile" />
+      <Compile Include="Dockerfile" />
+      <Content Include="appsettings.json">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\CrimeControl.LoginCom\CrimeControl.LoginCom.csproj" />
+      <ProjectReference Include="..\CrimeControl.Reporting\CrimeControl.Reporting.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Update="CriminalPerson Managment.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\LoginForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\ManageAppUsersForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\MainForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\ManageCrimesForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\CriminalCaseForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\CriminalPersonSearchForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\JudgmentForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\ManageCriminalGangsForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\PhotoShowForm.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Forms\CrimeStatsForm.cs" />
+    </ItemGroup>
+
+</Project>
