@@ -1,40 +1,15 @@
-2023, ОБД
+"Interpol Card Index"
 
-ІТІНФ-22-3
+This project is dedicated to the creation of an information system called "Interpol Card Index". The system is designed to retrieve information about registered criminals, their criminal organisations, and the crimes they have committed. It allows the user to access criminal cases and view their details, such as opening and closing dates (if the case has been completed). In addition, if the user has system administrator rights, they can edit information, add new criminals and crimes, open or close cases, and even set prison terms for criminals. For convenient analysis, the system also provides a visual representation of the data in the form of comparative diagrams.
 
-Об'єздова Анастасія Володимирівна
+The aim of the work was to use DBMS tools to enable fast interaction between the program and the database. C# was chosen as the programming language for visualisation and interaction with the system. The program was created using Visual Studio 2022 on the .NET 6 platform with Windows Forms, using ADO.NET — a data-access technology based on the .NET Framework — and Dapper, a technology for mapping SQL query results to C# classes.
 
-"Картотека Інтерполу"
+The project contains:
 
-Курсова робота присвячена створенню інформаційної системи під назвою «Картотека Інтерполу». Ця система призначена для отримання інформації про зареєстрованих злочинців, їх кримінальні об'єднання та вчинені ними злочини. Вона надає можливість долучення до кримінальних справ, ознайомлення з їхніми деталями, такими як дати відкриття та закриття (якщо ця справа завершена). Також, якщо користувач має права адміністратора системи, він може редагувати інформацію, додавати нових злочинців та злочини, відкривати або закривати справи та навіть встановлювати терміни ув'язнення для злочинців. Крім цього, для зручного аналізу, система надає візуальне відображення даних у вигляді порівняльних діаграм.
-Метою роботи було використання засобів СУБД з метою швидкої взаємодії програми з базою даних. Для візуалізації та взаємодії із системою було обрано мову програмування C#, програма була створена за допомогою Visual Studio 2022 з використанням платформи .Net 6, Windows Forms, безпосередньо ADO.NET, яка є технологією роботи з даними, яка заснована на платформі .NET Framework та Dapper - технологією зіставлення (мапінгу) результатів sql-запитів з класами C#.
+Comments.txt — instructions for running the program
+CrimeControl.sln — the Visual Studio project
+CriminalDatabase3.bacpac — the database file
+global.json — SDK configuration
+.gitignore — a text file used by the Git version control system
 
-Користувачі: 
-
-Адмін - може редагувати дані.
-
-Логін: test1
-Пароль: 123
-
-Переглядач - може тільки переглядати.
-
-Логін: test2
-Пароль: 123
-
-Архів має:
-
-2023_ОБД_ІТІНФ_22_3_ОбєздоваА.docs - записка у вигляді docs файлу
-
-2023_ОБД_ІТІНФ_22_3_ОбєздоваА.pdf - записка у вигляді pdf файлу
-
-Comments.txt - Інструкція по запуску програми
-
-СrimeControl.sln - Visual studio програма
-
-CriminalDatabase3.bacpac - файл базы даних
-
-global.json - конфігурація SDK
-
-.gitignore - текстовий файл, який використовується в системі контролю версій Git
-
-Та інше.
+And others.
